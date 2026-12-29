@@ -1,0 +1,19 @@
+# Auditor de referências (G12/G16): falha quando CLAUDE.md, AGENTS.md ou documento aponta para arquivo que não existe.
+# --sem-home: caminhos ~/ são da máquina do usuário e não existem aqui.
+# Os testes do Blood ainda não rodam aqui (item P3-1 do PENDENCIAS.md).
+name: CI (auditor)
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  auditar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Auditar referências
+        run: python3 scripts/auditar-referencias.py . --tudo --sem-home

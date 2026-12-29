@@ -1,0 +1,10 @@
+{
+  "plano": null,
+  "entregas": [
+    {
+      "data": "2026-12-28",
+      "o_que": "Base do projeto criada",
+      "como": "Esqueleto do blood new, documentos de acompanhamento, auditor e pre-commit"
+    }
+  ]
+}

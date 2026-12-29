@@ -1,0 +1,30 @@
+.blood/
+*.exe
+*.dll
+*.pdb
+*.lib
+*.exp
+*.o
+*.obj
+/calendario
+
+# Segredos e credenciais (G13): nunca versionar
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+secrets/
+
+# Banco e dados locais
+*.db
+*.sqlite
+*.sqlite3
+
+# Logs, editor e SO
+*.log
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
